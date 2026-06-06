@@ -1,7 +1,61 @@
 nav {
     display: flex;
     justify-content: space-between;
-    padding: 1rem;
+    padding: 2.5rem 2.5rem;
+}
+
+.left-side, .right-side {
+    font-size: 20px;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.project-card {
+    padding: 2rem 0;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.project-grid-of-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 4rem;
+}
+
+.project-grid .project-card {
+    padding: 0;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    border: rgb(205, 205, 205) solid 0.01px;
+}
+
+.profile-photo {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+    
 }
 
 h1 {
@@ -11,20 +65,23 @@ h1 {
 }
 
 h2 {
-    font-size: 50px;
+    font-size: 40px;
     font-family: Arial, Helvetica, sans-serif;
     color: black;
 }
 
 h3 {
-    font-size: 30px;
+    font-size: 24px;
     font-family: Arial, Helvetica, sans-serif;
     color: black;
+    margin-top: 4rem;
 }
 
 p {
+    font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
     color: black;
+    margin-top: 1rem;
 }
 
 a {
@@ -33,9 +90,5 @@ a {
     color: black;
 }
 
-.left-side, .right-side {
-    display: flex;
-    gap: 1.5rem;
-    justify-content: center;
-    align-items: center;
-}
+
+
