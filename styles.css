@@ -90,5 +90,13 @@ a {
     color: black;
 }
 
+footer {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+}
 
+li {
+    font-family: Arial, Helvetica, sans-serif
+}
 

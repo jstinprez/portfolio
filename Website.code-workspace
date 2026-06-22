@@ -1,0 +1,13 @@
+{
+    "folders": [
+        {
+            "path": "."
+        },
+        {
+            "path": "../google_homepage"
+        }
+    ],
+    "settings": {
+        "liveServer.settings.multiRootWorkspaceName": "Website"
+    }
+}
