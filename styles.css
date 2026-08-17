@@ -726,14 +726,7 @@ a {
   }
 
   .project-card__desc {
-    max-width: 100%;
-    width: auto;
-    left: 40px;
-    right: 40px;
-    top: auto;
-    bottom: 44px;
-    position: static;
-    margin-top: 16px;
+    display: none;
   }
 
   .project-card__title-block {
