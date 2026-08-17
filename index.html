@@ -1,47 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website/Homepage</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Justin Perez — Portfolio</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav>
-        <div class="left-side">
-            <a href="./index.html">justin perez</a>
-        </div>
 
-        <div class="right-side">
-            <a href="./pages/work.html">works</a>
-            <a href="./pages/about.html">about</a>
-        </div>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="index.html" class="logo">Justin Perez</a>
+    <nav class="main-nav">
+      <a href="works.html">Works</a>
+      <a href="about.html">About</a>
     </nav>
-    <main>
-        <div> 
-            <h1> Hi, <br> I'm Justin, a designer/ <br> developer based in <br> Chicago.</h1>
+  </div>
+</header>
+
+<main>
+  <div class="hero-viewport">
+    <section class="hero">
+      <p class="hero-eyebrow">Hi! I&rsquo;m Justin.</p>
+      <h1 class="hero-heading">A multidisciplinary designer focusing on digital experiences.</h1>
+    </section>
+    <h2 class="projects-heading">Featured Projects</h2>
+  </div>
+
+  <section class="projects" id="works">
+    <div class="project-grid">
+
+      <article class="project-card project-card--wide" style="background-image:url('assets/images/cognitive-pathway-xtreme.jpg')">
+        <div class="project-card__overlay"></div>
+        <div class="project-card__title-block">
+          <h3 class="project-card__title">Cognitive Pathway Xtreme</h3>
+          <a href="cpax-project.html" class="btn btn--outline">View Project</a>
         </div>
+        <p class="project-card__desc">Contributed to an international VR research initiative studying cognitive decision-making and spatial navigation across two immersive maze environments, built in Unity.</p>
+      </article>
 
-        <div> 
-            <h2>Projects</h2>
-            
-            <hr>
-            <div class="project-card">
-                <div class="project-image-side">
-                    <img src="./images/covers/lyric-theater-cover.jpg" class="project-image">
-                </div>
+      <div class="project-row">
+        <article class="project-card project-card--split-lg" style="background-image:url('assets/images/lyric-theater.jpg')">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__title-block">
+            <h3 class="project-card__title">The Lyric Theater Website Redesign</h3>
+            <a href="https://www.lyrictheater.com/" target="_blank" rel="noopener" class="btn btn--outline">View Project</a>
+          </div>
+        </article>
+        <article class="project-card project-card--split-sm" style="background-image:url('assets/images/iversens-bakery.jpg')">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__title-block">
+            <h3 class="project-card__title">Iversen&rsquo;s Bakery Website Redesign</h3>
+            <a href="https://www.iversenbakery.com/" target="_blank" rel="noopener" class="btn btn--outline">View Project</a>
+          </div>
+        </article>
+      </div>
 
-                <div class="project-info">
-                    <h3> Project Title </h3> 
-                    <h4> Project Tools</h4>
-                    <p> Project Description </p>
-                    <button>View Project</button>
-                </div>
-            </div>
-            <hr>
-
-
+      <article class="project-card project-card--wide" style="background-image:url('assets/images/off-the-roads.jpg')">
+        <div class="project-card__overlay"></div>
+        <div class="project-card__title-block">
+          <h3 class="project-card__title">Off The Roads (VR Project)</h3>
+          <a href="off-the-roads.html" class="btn btn--outline">View Project</a>
         </div>
-    </main>
+        <p class="project-card__desc">A team VR project researching urban heat and traffic congestion in Metro Manila, Philippines, developed in Unity (C#) for UIC&rsquo;s CAVE2 immersive environment.</p>
+      </article>
+
+      <div class="project-row">
+        <article class="project-card project-card--split-sm" style="background-image:url('assets/images/fifa-wc26-chicago.jpg')">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__title-block">
+            <h3 class="project-card__title">FIFA WC26 Chicago<br>Poster Series</h3>
+            <a href="fifa-wc26.html" class="btn btn--outline">View Project</a>
+          </div>
+        </article>
+        <article class="project-card project-card--split-lg" style="background-image:url('assets/images/april-greiman.jpg')">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__title-block">
+            <h3 class="project-card__title">April Greiman: Editorial Booklet</h3>
+            <a href="april-greiman-booklet.html" class="btn btn--outline">View Project</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <a href="works.html" class="btn btn--filled see-all">See All Works</a>
+  </section>
+</main>
+
+<footer class="site-footer" id="about">
+  <div class="site-footer__inner">
+    <h2 class="footer-heading">Find Me</h2>
+    <div class="footer-links">
+      <div class="footer-link-group">
+        <p class="footer-label">Email</p>
+        <p class="footer-value">jpere257@uic.edu</p>
+      </div>
+      <div class="footer-link-group">
+        <p class="footer-label">LinkedIn</p>
+        <p class="footer-value"><a href="https://www.linkedin.com/in/jstinprez/" target="_blank" rel="noopener">jstinprez</a></p>
+      </div>
+      <div class="footer-link-group">
+        <p class="footer-label">GitHub</p>
+        <p class="footer-value"><a href="https://github.com/jstinprez" target="_blank" rel="noopener">jstinprez</a></p>
+      </div>
+    </div>
+    <p class="footer-copyright">&copy; 2026 Justin Perez</p>
+  </div>
+</footer>
+
 </body>
 </html>
